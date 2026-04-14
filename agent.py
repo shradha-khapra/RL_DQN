@@ -51,6 +51,7 @@ class Agent:
 
 
     def run(self, is_training=True, render=False):
+        epsilon = self.epsilon_init if is_training else 0.0
 
         env = gym.make("FlappyBird-v0", render_mode="human" if render else None)
 
